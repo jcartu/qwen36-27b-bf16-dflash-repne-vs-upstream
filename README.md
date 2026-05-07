@@ -1,3 +1,10 @@
+[![← qwen-bench hub](https://img.shields.io/badge/%E2%86%90-qwen--bench_hub-blueviolet?style=for-the-badge)](https://github.com/jcartu/qwen-bench)
+
+> Part of the [`qwen-bench`](https://github.com/jcartu/qwen-bench) ongoing benchmark series.
+> See the hub for the current SOTA leaderboard and a chronological index of all studies.
+
+---
+
 # Qwen3.6-27B BF16 + DFlash speculative decoding — Repne fork vs Upstream vLLM v0.20.1
 
 Head-to-head benchmark of the same model and same speculative method (`dflash`, num_speculative_tokens=8, drafter `z-lab/Qwen3.6-27B-DFlash`) on two different vLLM builds, dual NVIDIA RTX PRO 6000 Blackwell (TP=2).
